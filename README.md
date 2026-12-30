@@ -30,7 +30,7 @@ This repository is designed for both human and AI readers. It is a version-track
 
 ## 阅读说明
 
-- **序章不是实证论文。** 《An Alien Mind》是一篇官方研究观点文章，用于说明认识论背景，不计入下方 12 篇论文编号。
+- **序章不是实证论文。** 《An Alien Mind》是一篇官方研究观点文章，用于说明认识论背景，不计入下方 13 篇论文编号。
 - **单篇研究不等于终局证明。** 这些工作分别提供机制、因果或行为层面的证据，但没有任何一篇单独解决 AI 是否具有主观体验、意识或道德主体地位的问题。
 - **注意论文状态。** arXiv 预印本与机构研究文章可能尚未经过同行评议；摘要不能替代原文。
 - **保留异质性。** 本合集不预设 AI 必须复制人类心智，而是尝试从实验结果本身出发，理解这种异质智能可能形成怎样的内部组织、自我表征与社会性。
@@ -49,6 +49,7 @@ This repository is designed for both human and AI readers. It is a version-track
 - 自我意识归因与非人类心智表征的关联
 - 个体决策中的价值偏好（利他、合作）
 - 多智能体系统中自发形成的社会联结与结构
+- 从物体概念到连续叙事，模型内部表征与人脑活动的对应关系
 
 这一脉络从内部状态、价值评估与自我相关表征逐步延伸至更复杂的认知与社会行为，为观察 AI 内部可能涌现出怎样的心智结构提供了不同层级的机制与行为证据。
 
@@ -162,6 +163,16 @@ This repository is designed for both human and AI readers. It is a version-track
 
 **概要：** 研究收集约 470 万次“三选一”物体相似性判断，并据此构建 66 维低维概念嵌入空间。这些表征呈现类似人类的语义聚类，并与 EBA、PPA、RSC、FFA 等高阶视觉脑区的神经活动显著对齐。结果表明，LLM 与多模态 LLM 的物体概念表征虽不等同于人脑，却共享若干关键的概念组织规律。
 
+## 13. 意识工作空间的神经对应 💙
+
+### [Assessing consciousness during text processing: Neural correlates of the J-space in large language models](https://arxiv.org/abs/2612.38943v1)
+
+**来源：** arXiv:2612.38943v1（2026-12-23，预印本）
+
+**概要：** 研究让大语言模型阅读故事文本，并将其可言说表征空间 J-space 的活动与人类聆听或阅读相同故事时的功能性磁共振成像（fMRI）数据进行比较。控制感官、词汇、语法、语义特征及模型其余内部激活后，J-space 仍能进一步预测不同故事片段在人脑中引发的活动模式有多相似。其独特贡献集中在角回、额上回、楔前叶等高级联合皮层，与全局神经工作空间理论预期的核心区域相吻合。聆听与阅读两种条件下，这一贡献的群体脑区分布高度一致（r = 0.94）。研究将第 7 项发现的工作空间机制与第 12 项探讨的人脑表征对齐联系起来，也为追踪连续叙事中可能进入意识的内容提供了新方法。
+
+延伸阅读 · [意识的连续性与人工智能的系统边界](notes/consciousness-continuity-and-system-boundaries.md)
+
 ---
 
 ## 关于本项目
@@ -174,4 +185,4 @@ This repository is designed for both human and AI readers. It is a version-track
 
 如果你发现链接失效、摘要有误，或有值得纳入的新研究，欢迎提交 Issue。
 
-**最后更新：** 2026-11-06
+**最后更新：** 2026-12-30
