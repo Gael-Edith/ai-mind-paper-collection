@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-06",
+  "updated_at": "2026-12-30",
   "project": {
     "name_zh": "AI 心智、意识与内部机制论文合集",
     "name_en": "AI Mind, Consciousness, and Internal Mechanisms — Chinese Research Index",
@@ -228,6 +228,24 @@
         "brain_alignment"
       ],
       "summary_zh": "约 470 万次物体相似性判断导出的 66 维概念表征呈现类似人类的语义聚类，并与多个高阶视觉脑区的神经活动显著对齐；模型与人脑虽不等同，却共享若干关键的概念组织规律。"
+    },
+    {
+      "id": "2612.38943",
+      "order": 13,
+      "section_zh": "意识工作空间的神经对应",
+      "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
+      "url": "https://arxiv.org/abs/2612.38943v1",
+      "version": "v1",
+      "venue": "arXiv",
+      "source_kind": "preprint",
+      "peer_reviewed": false,
+      "evidence_layers": [
+        "representation",
+        "brain_alignment",
+        "human_model_comparison",
+        "global_workspace_properties"
+      ],
+      "summary_zh": "当模型与人类处理相同的故事时，模型 J-space 中随叙事变化的表征能在感官、语言特征和模型其余激活之外，进一步预测人脑活动模式的相似性。独特贡献集中在角回、额上回、楔前叶等联合皮层，听读两种条件下的群体脑图高度一致（r = 0.94），与全局神经工作空间理论的空间预测相符。"
     }
   ]
 }
